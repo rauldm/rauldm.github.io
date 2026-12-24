@@ -6,6 +6,7 @@
 <title>Raúl Delgado</title>
 <meta name="description" content="Raúl Delgado, Strategic Operations Lead at Allianz Technology Spain Hub. Manager development, career development and AI in talent.">
 <link rel="canonical" href="https://rauldm.github.io/">
+<link rel="alternate" type="application/rss+xml" title="Raúl Delgado" href="/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raúl Delgado">
 <meta property="og:title" content="Raúl Delgado">
@@ -19,12 +20,12 @@
 <meta name="twitter:description" content="Strategic Operations Lead at Allianz Technology Spain Hub. Neuroscience PhD turned talent leader who builds with AI.">
 <meta name="twitter:image" content="https://rauldm.github.io/assets/og.jpg">
 <meta name="theme-color" content="#F5F8FB">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C0E11'/%3E%3Crect x='7' y='22' width='18' height='4' fill='%23E8590C'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070C18'/%3E%3Crect x='7' y='22' width='18' height='4' fill='%235CF56B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Direction: technical editorial. Cool paper, ink, one orange accent taken from the portrait.
+/* Direction: technical editorial. Cool paper, ink, blue accent, with black, blue and neon green for the writing section.
    Layout: hero split text / triptych, then spec-sheet sections with a label rail and thin rules. */
 :root {
   --paper: #F5F8FB;
@@ -32,8 +33,10 @@
   --ink: #0C0E11;
   --ink-2: #48505A;
   --line: #C5CDD6;
-  --accent: #E8590C;
-  --accent-ink: #B8430A;
+  --accent: #1767D2;
+  --neon: #5CF56B;
+  --night: #070C18;
+  --accent-ink: #1257B5;
   --font-display: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
   --font-body: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -115,7 +118,7 @@ h1 span { display: block; }
   transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
 .btn--solid { background: var(--ink); color: #fff; }
-.btn--solid:hover { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+.btn--solid:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn--ghost:hover { background: var(--ink); color: var(--paper); }
 
 .fig { position: relative; margin: 0; padding-left: 26px; }
@@ -188,6 +191,27 @@ p { margin: 0; }
 .status .mono { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); }
 .status .mono::before { content: ""; width: 9px; height: 9px; background: var(--accent); border-radius: 50%; }
 
+/* writing */
+.night { background: linear-gradient(120deg, #05080F, #0A1A3A); color: #fff; border-top: 0; }
+.night .sec-label { color: #B4C6E4; }
+.night .sec-label::before { background: var(--neon); }
+.night a:focus-visible { outline-color: var(--neon); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px 24px; }
+.card { text-decoration: none; }
+.card img { display: block; width: 100%; height: auto; border: 1px solid #23365C; }
+.card .mono { display: block; margin: 16px 0 8px; color: var(--neon); font-size: 11px; }
+.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+.feed { margin-top: 36px; color: #B4C6E4; }
+
+/* article */
+.article { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+.article h1 { font-size: clamp(34px, 5.4vw, 58px); line-height: 1.04; font-stretch: 112%; text-wrap: balance; }
+.article img { display: block; width: 100%; height: auto; margin: 36px 0; }
+.article .text { font-size: 19px; line-height: 1.65; }
+.article .text p, .article .text ol { margin: 0 0 1.15em; }
+.article .text li { margin-bottom: 0.6em; }
+.article .text a { color: var(--accent-ink); }
+
 /* contact */
 .contact { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between; }
 .contact h2 { margin: 0; }
@@ -231,6 +255,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
       <a href="#path">Path</a>
       <a href="#work">Work</a>
       <a href="#teaching">Teaching</a>
+      <a href="#writing">Writing</a>
       <a class="cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -385,9 +410,33 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
     </div>
   </section>
 
+  <section class="sec night" id="writing">
+    <div class="wrap">
+      <div class="sec-label mono">06 / Writing</div>
+      <div>
+        <h2>Building with AI.</h2>
+        <div class="cards">
+          <!-- writing:start -->
+          <a class="card" href="writing/being-wrong/">
+            <img src="writing/img/being-wrong.jpg" width="1200" height="627" alt="" loading="lazy">
+            <span class="mono">Science meets AI / November 2026</span>
+            <h3>In research, being wrong is part of the job</h3>
+          </a>
+          <a class="card" href="writing/most-useful-ai-skill/">
+            <img src="writing/img/most-useful-ai-skill.jpg" width="1200" height="627" alt="" loading="lazy">
+            <span class="mono">Building with AI / October 2026</span>
+            <h3>The most useful AI skill I&#x27;ve learned has nothing to do with code</h3>
+          </a>
+          <!-- writing:end -->
+        </div>
+        <p class="feed mono"><a href="feed.xml">Follow by RSS</a></p>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="contact">
     <div class="wrap">
-      <div class="sec-label mono">06 / Contact</div>
+      <div class="sec-label mono">07 / Contact</div>
       <div class="contact">
         <h2>Let's talk about people and AI.</h2>
         <div class="reach"><a class="btn btn--solid" href="https://www.linkedin.com/in/rauldm">LinkedIn <span aria-hidden="true">→</span></a></div>
