@@ -80,6 +80,7 @@ for p in posts:
   <div class="actions"><a class="btn btn--solid" href="https://www.linkedin.com/in/rauldm">Discuss it on LinkedIn <span aria-hidden="true">→</span></a><a class="btn btn--ghost" href="../../#writing">More writing</a></div>
 </main>
 <footer><div class="wrap mono"><span>© Raúl Delgado</span><span>Talent / Operations / AI</span></div></footer>
+<script data-goatcounter="https://rauldm.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
 '''
