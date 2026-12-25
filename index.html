@@ -218,8 +218,12 @@ p { margin: 0; }
 /* contact */
 .contact { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between; }
 .contact h2 { margin: 0; }
+.reach .btn { justify-content: center; }
+.night .btn--ghost { border-color: #B4C6E4; color: #fff; }
+.night .btn--ghost:hover { background: #fff; color: var(--night); }
+.note { margin-top: 14px; max-width: 34em; color: #B4C6E4; font-size: 17px; }
 
-.reach { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.reach { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
 .mail { font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.04em; }
 .made { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .made:hover { color: #fff; }
@@ -357,11 +361,11 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
         <div class="focus">
           <div>
             <h3>Building with AI</h3>
-            <p>Using Claude Code, I built two AI prototypes: a feedback triage tool and an internal mobility matchmaker.</p>
+            <p>I use Claude Code to turn everyday problems into prototypes that people can try and react to.</p>
           </div>
           <div>
-            <h3>Digital Twin proof of concept</h3>
-            <p>First global Idea Owner funded by the Innovation Council of my company for a Digital Twin proof of concept.</p>
+            <h3>From idea to proof of concept</h3>
+            <p>Took an AI idea from the first pitch to a funded proof of concept.</p>
           </div>
           <div>
             <h3>Global career processes</h3>
@@ -459,8 +463,9 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
     <div class="wrap">
       <div class="sec-label mono">08 / Contact</div>
       <div class="contact">
-        <h2>Let's talk about people and AI.</h2>
-        <div class="reach"><a class="btn btn--solid" href="https://www.linkedin.com/in/rauldm">LinkedIn <span aria-hidden="true">→</span></a></div>
+        <div><h2>Let's talk about people and AI.</h2>
+        <p class="note">Always happy to compare notes on AI adoption, or to join a talk or a class. Views are my own.</p></div>
+        <div class="reach"><a class="btn btn--solid" href="https://www.linkedin.com/in/rauldm">LinkedIn <span aria-hidden="true">→</span></a><a class="btn btn--ghost" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#114;&#46;&#114;&#97;&#117;&#108;&#100;&#109;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;?subject=%5BContact%20Web%5D%20Connect%20about%20AI">Email me</a></div>
       </div>
     </div>
   </section>
