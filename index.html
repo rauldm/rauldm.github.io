@@ -221,6 +221,7 @@ p { margin: 0; }
 .reach .btn { justify-content: center; }
 .night .btn--mail { background: var(--accent); border-color: var(--accent); color: #fff; }
 .night .btn--mail:hover { background: #fff; border-color: #fff; color: var(--night); }
+.note + .note { color: #fff; overflow-wrap: anywhere; }
 .note { margin-top: 14px; max-width: 34em; color: #B4C6E4; font-size: 17px; }
 
 .reach { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
@@ -464,7 +465,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
       <div class="sec-label mono">08 / Contact</div>
       <div class="contact">
         <div><h2>Let's talk about people and AI.</h2>
-        <p class="note">Always happy to compare notes on AI adoption, or to join a talk or a class. Views are my own.</p></div>
+        <p class="note">Always happy to compare notes on AI adoption, or to join a talk or a class. Views are my own.</p>
+        <p class="note" id="mail-help" role="status" hidden></p></div>
         <div class="reach"><a class="btn btn--solid" href="https://www.linkedin.com/in/rauldm">LinkedIn <span aria-hidden="true">→</span></a><a class="btn btn--mail" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#114;&#46;&#114;&#97;&#117;&#108;&#100;&#109;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;?subject=%5BContact%20Web%5D%20Connect%20about%20AI">Email me <span aria-hidden="true">→</span></a></div>
       </div>
     </div>
@@ -480,6 +482,19 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: 
   </div>
 </footer>
 
+<script>
+// Some browsers have no mail app linked, so the button also copies the address and shows it.
+document.querySelector('.btn--mail').addEventListener('click', function () {
+  var address = this.href.slice(7).split('?')[0];
+  var help = document.getElementById('mail-help');
+  function show(copied) {
+    help.textContent = 'No mail app opened? Write to ' + address + (copied ? ' (copied to your clipboard).' : '.');
+    help.hidden = false;
+  }
+  show(false);
+  if (navigator.clipboard) navigator.clipboard.writeText(address).then(function () { show(true); }, function () {});
+});
+</script>
 <script data-goatcounter="https://rauldm.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
